@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/validate.py
+!/test_validate.py
+!/example/
+!/example/sources.csv
+!/example/claims.csv
+!/example/parents.csv
